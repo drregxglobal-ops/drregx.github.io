@@ -1,0 +1,131 @@
+<!-- Dr.RegX - Single-file demo website
+     Save this file as index.html and open in a browser.
+     Small, mobile-responsive blog-style site inspired by the example provided.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dr.RegX — Regulatory & Quality Resources</title>
+  <meta name="description" content="Dr.RegX — news, articles, checklists and training for medical device regulatory & quality compliance." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f6f7fb;--card:#ffffff;--muted:#6b7280;--accent:#0b5fff}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; background:var(--bg); color:#0f172a}
+    .container{max-width:960px;margin:36px auto;padding:16px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#0b5fff,#6c8cff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    nav a{margin-left:14px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{background:linear-gradient(180deg,rgba(11,95,255,0.08),transparent);padding:22px;border-radius:12px;margin-top:16px;display:flex;flex-direction:column;gap:12px}
+    .hero h1{margin:0;font-size:26px}
+    .hero p{margin:0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:18px}
+    main{min-width:0}
+    .post{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 1px 4px rgba(12,15,25,0.04);margin-bottom:14px}
+    .post h2{margin:0 0 6px 0;font-size:18px}
+    .post .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+    .excerpt{color:#111827;font-size:14px;line-height:1.45}
+    aside{position:relative}
+    .card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 1px 4px rgba(12,15,25,0.04);margin-bottom:14px}
+    .subscribe input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9f2;margin-top:8px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.logo{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">DR</div>
+        <div>
+          <div style="font-weight:700">Dr.RegX</div>
+          <div style="font-size:13px;color:var(--muted)">Regulatory & Quality resources</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#posts">Articles</a>
+        <a href="#about">About</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">News, templates and training for medical device QA & regulatory</h1>
+      <p>Checklists, SOP templates, audit tips and short training — curated for contract manufacturers and device teams.</p>
+      <div style="margin-top:8px">
+        <a class="btn" href="#resources">Download checklist</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <main>
+        <section id="posts">
+          <!-- Example post 1 -->
+          <article class="post">
+            <div class="meta">Nov 30, 2025 • Templates</div>
+            <h2>Customer Audit Readiness Checklist — Quick Start</h2>
+            <p class="excerpt">A compact checklist to prepare your QMS and evidence package ahead of customer audits. Includes document list and sample evidence mapping.</p>
+            <p style="margin-top:12px"><a href="#" class="btn">Read more</a></p>
+          </article>
+
+          <!-- Example post 2 -->
+          <article class="post">
+            <div class="meta">Nov 20, 2025 • Regulatory</div>
+            <h2>Applying ISO 13485 risk-based thinking to supplier change control</h2>
+            <p class="excerpt">How to link supplier risk classification to change control thresholds and required verification activities.</p>
+            <p style="margin-top:12px"><a href="#" class="btn">Read more</a></p>
+          </article>
+
+          <!-- More posts can be copied here -->
+        </section>
+
+        <section id="about" style="margin-top:14px">
+          <div class="card">
+            <h3 style="margin-top:0">About Dr.RegX</h3>
+            <p style="color:var(--muted);margin:0">Dr.RegX is a resource hub for professionals working in medical device regulatory and quality. We publish short guides, templates and training to make audits and regulatory work easier.</p>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card subscribe">
+          <h4 style="margin:0">Subscribe</h4>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px">Get new templates and short training notes by email.</p>
+          <input type="email" placeholder="you@company.com" aria-label="Email address" />
+          <div style="margin-top:8px"><a class="btn" href="#">Subscribe</a></div>
+        </div>
+
+        <div class="card" id="resources">
+          <h4 style="margin:0">Featured resources</h4>
+          <ul style="margin-top:10px;padding-left:18px;color:var(--muted)">
+            <li>Audit opening meeting slides (editable PPT)</li>
+            <li>Customer audit readiness checklist (PDF)</li>
+            <li>ISO 13485 internal audit guide (sample)</li>
+          </ul>
+        </div>
+
+        <div class="card" id="contact">
+          <h4 style="margin:0">Contact</h4>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px">Email: <a href="mailto:hello@drregx.example">hello@drregx.example</a></p>
+          <p style="color:var(--muted);font-size:13px;margin-top:6px">Or use the contact form (coming soon)</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>© Dr.RegX — Templates & guidance for regulatory & quality. Built with ❤️</div>
+      <div style="margin-top:6px;color:var(--muted);font-size:12px">Tip: edit this file to add your posts or deploy on GitHub Pages for free hosting.</div>
+    </footer>
+  </div>
+
+  <!-- Optional simple script to show 'Read more' behaviour; replace with real pages later -->
+  <script>
+    document.querySelectorAll('.post a').forEach(a=>a.addEventListener('click', function(e){e.preventDefault();alert('This demo is a single-page template. Replace the link with your post page.');}));
+  </script>
+</body>
+</html>
